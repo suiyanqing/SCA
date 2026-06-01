@@ -1,0 +1,92 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.sca:backend-character-portrait >-----------------
+[INFO] Building SCA Backend - Character Portrait 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.5:run (default-cli) > test-compile @ backend-character-portrait >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend-character-portrait ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend-character-portrait ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend-character-portrait ---
+[INFO] skip non existing resourceDirectory C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend\backend-character-portrait\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ backend-character-portrait ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.5:run (default-cli) < test-compile @ backend-character-portrait <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.5:run (default-cli) @ backend-character-portrait ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-06-01T13:54:03.912+08:00  INFO 35620 --- [sca-backend] [           main] c.s.p.CharacterPortraitApplication       : Starting CharacterPortraitApplication using Java 17.0.19 with PID 35620 (C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend\backend-character-portrait\target\classes started by M00053587 in C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend\backend-character-portrait)
+2026-06-01T13:54:03.913+08:00 DEBUG 35620 --- [sca-backend] [           main] c.s.p.CharacterPortraitApplication       : Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-01T13:54:03.914+08:00  INFO 35620 --- [sca-backend] [           main] c.s.p.CharacterPortraitApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-01T13:54:04.701+08:00  INFO 35620 --- [sca-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-01T13:54:04.709+08:00  INFO 35620 --- [sca-backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-01T13:54:04.710+08:00  INFO 35620 --- [sca-backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-01T13:54:04.764+08:00  INFO 35620 --- [sca-backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-01T13:54:04.765+08:00  INFO 35620 --- [sca-backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 817 ms
+2026-06-01T13:54:04.776+08:00  INFO 35620 --- [sca-backend] [           main] com.sca.common.config.CorsConfig         : CORS 配置: allowCredentials=true, allowedOrigins=[http://localhost:5173]
+2026-06-01T13:54:04.813+08:00  INFO 35620 --- [sca-backend] [           main] c.sca.portrait.config.FileStorageConfig  : 文件存储根目录: C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend\backend-character-portrait\CharacterPortrait\data
+2026-06-01T13:54:04.861+08:00  INFO 35620 --- [sca-backend] [           main] c.s.p.repository.RuleConfigRepository    : 规则配置目录: C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend\backend-character-portrait\CharacterPortrait\data\rules
+2026-06-01T13:54:04.914+08:00  INFO 35620 --- [sca-backend] [           main] c.s.p.s.impl.RuleEngineServiceImpl       : 规则配置已加载，版本: 1.0.0
+2026-06-01T13:54:05.195+08:00  INFO 35620 --- [sca-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-06-01T13:54:05.202+08:00  INFO 35620 --- [sca-backend] [           main] c.s.p.CharacterPortraitApplication       : Started CharacterPortraitApplication in 1.564 seconds (process running for 1.856)
+2026-06-01T13:54:59.729+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-01T13:54:59.729+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-01T13:54:59.730+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-06-01T13:55:31.507+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-3] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:55:47.092+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-7] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:57:26.365+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-5] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:57:31.065+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-6] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:57:31.065+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-6] c.s.p.service.impl.PersonServiceImpl     : 使用规则引擎生成人物画像（降级模式）
+2026-06-01T13:57:31.072+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-6] c.s.p.repository.PersonRepository        : 人物画像已保存: id=060d07b1-0537-4fad-ac75-241845ea71d4, path=C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend\backend-character-portrait\CharacterPortrait\data\persons\060d07b1-0537-4fad-ac75-241845ea71d4.json
+2026-06-01T13:57:41.684+08:00  WARN 35620 --- [sca-backend] [nio-8080-exec-9] c.s.c.exception.GlobalExceptionHandler   : 业务异常: code=4001, message=分析结果不存在
+2026-06-01T13:57:44.468+08:00  WARN 35620 --- [sca-backend] [nio-8080-exec-1] c.s.c.exception.GlobalExceptionHandler   : 业务异常: code=4001, message=分析结果不存在
+2026-06-01T13:57:45.203+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-4] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:57:46.947+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-3] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:57:46.947+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-3] c.s.p.service.impl.AnalysisServiceImpl   : 使用规则引擎进行个性分析（降级模式），personId=060d07b1-0537-4fad-ac75-241845ea71d4
+2026-06-01T13:57:46.962+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-3] c.s.p.repository.AnalysisRepository      : 分析结果已保存: id=da7e62dd-ca2e-4057-9bdb-10dac744584e
+2026-06-01T13:58:11.610+08:00  WARN 35620 --- [sca-backend] [nio-8080-exec-5] c.s.c.exception.GlobalExceptionHandler   : 业务异常: code=3000, message=人物画像不存在
+2026-06-01T13:58:31.838+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-2] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:58:33.487+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-8] c.s.p.service.impl.DocumentServiceImpl   : 文件 MIME 检测: name=人物描述.txt, ext=txt, detectedMime=text/plain
+2026-06-01T13:58:33.503+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-8] c.s.p.service.impl.DocumentServiceImpl   : 文档上传成功: id=34cddf7b-094b-44d2-ab30-abe51b1d4c8c, name=人物描述.txt, mime=text/plain
+2026-06-01T13:58:33.541+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-9] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:58:33.541+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-9] c.s.p.service.impl.PersonServiceImpl     : 使用规则引擎生成人物画像（降级模式）
+2026-06-01T13:58:33.547+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-9] c.s.p.repository.PersonRepository        : 人物画像已保存: id=6713f2e3-4753-46eb-9b81-319bfc373d5f, path=C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend\backend-character-portrait\CharacterPortrait\data\persons\6713f2e3-4753-46eb-9b81-319bfc373d5f.json
+2026-06-01T13:58:51.923+08:00  WARN 35620 --- [sca-backend] [nio-8080-exec-1] c.s.c.exception.GlobalExceptionHandler   : 业务异常: code=4001, message=分析结果不存在
+2026-06-01T13:58:53.100+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-4] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:58:54.792+08:00 DEBUG 35620 --- [sca-backend] [nio-8080-exec-3] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
+2026-06-01T13:58:54.792+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-3] c.s.p.service.impl.AnalysisServiceImpl   : 使用规则引擎进行个性分析（降级模式），personId=6713f2e3-4753-46eb-9b81-319bfc373d5f
+2026-06-01T13:58:54.796+08:00  INFO 35620 --- [sca-backend] [nio-8080-exec-3] c.s.p.repository.AnalysisRepository      : 分析结果已保存: id=a53079d0-53f4-4b04-85d7-0ea069a8dac9
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  06:57 min
+[INFO] Finished at: 2026-06-01T14:00:59+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.5:run (default-cli) on project backend-character-portrait: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+
+C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend>

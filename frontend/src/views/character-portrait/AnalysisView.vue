@@ -91,10 +91,10 @@
       <div class="action-bar">
         <el-button
           type="warning"
-          :disabled="true"
+          :loading="analyzing"
           @click="handleReanalyze"
         >
-          重新分析（暂未开放）
+          重新分析
         </el-button>
         <el-button @click="$router.push('/character-portrait/history')">返回列表</el-button>
       </div>
@@ -142,20 +142,7 @@ async function loadAnalysis() {
 
 async function handleAnalyze() {
   const personId = route.params.personId as string
-
-  // 先检查 LLM 状态
-  try {
-    const status = await checkLlmStatus()
-    if (!status.llmAvailable && status.ruleEngineAvailable) {
-      showFallbackDialog.value = true
-      return
-    }
-  } catch {
-    showFallbackDialog.value = true
-    return
-  }
-
-  await doAnalyze(personId, false)
+  handleAnalyzeWithCheck(personId)
 }
 
 async function handleFallbackConfirm(choice: 'rule' | 'cancel') {
@@ -176,10 +163,25 @@ async function doAnalyze(personId: string, useFallback: boolean) {
     analyzing.value = false
   }
 }
-}
 
 function handleReanalyze() {
-  ElMessage.info('重新分析功能尚未开放，敬请期待')
+  const personId = route.params.personId as string
+  handleAnalyzeWithCheck(personId)
+}
+
+async function handleAnalyzeWithCheck(personId: string) {
+  // 先检查 LLM 状态
+  try {
+    const status = await checkLlmStatus()
+    if (!status.llmAvailable && status.ruleEngineAvailable) {
+      showFallbackDialog.value = true
+      return
+    }
+  } catch {
+    showFallbackDialog.value = true
+    return
+  }
+  await doAnalyze(personId, false)
 }
 
 onMounted(loadAnalysis)

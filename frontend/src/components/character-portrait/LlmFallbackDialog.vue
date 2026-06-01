@@ -2,7 +2,7 @@
   <el-dialog
     v-model="visible"
     title="LLM 服务不可用"
-    width="500px"
+    width="560px"
     :close-on-click-modal="false"
     :close-on-press-escape="false"
   >
@@ -112,6 +112,9 @@ function handleCancel() {
   margin-right: 0 !important;
   padding: 12px 16px;
   height: auto !important;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: break-word;
 }
 .option-content strong {
   display: block;
@@ -121,6 +124,10 @@ function handleCancel() {
   margin: 0;
   font-size: 13px;
   color: var(--el-text-color-secondary);
+  word-break: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  line-height: 1.5;
 }
 .dialog-footer {
   display: flex;

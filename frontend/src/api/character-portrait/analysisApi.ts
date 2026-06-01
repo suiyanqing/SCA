@@ -30,9 +30,8 @@ export function getAnalysisByPersonId(personId: string): Promise<AnalysisResultV
 
 /**
  * 重新分析人物个性
- * ⚠️ 后端暂未实现 POST /api/v1/analyses/{personId}/reanalyze
- * 前端预留，调用时提示功能不可用
+ * POST /api/v1/analyses/{personId}/reanalyze
  */
-export function reanalyzePerson(_personId: string): Promise<AnalysisResultVO> {
-  return Promise.reject(new Error('重新分析功能尚未开放，敬请期待'))
+export function reanalyzePerson(personId: string, useFallback: boolean = false): Promise<AnalysisResultVO> {
+  return request.post(`/analyses/${personId}/reanalyze`, null, { params: { useFallback } })
 }

@@ -44,4 +44,13 @@ public class AnalysisController {
         AnalysisResultVO vo = analysisService.getAnalysisByPersonId(personId);
         return ApiResponse.success(vo);
     }
+
+    @Operation(summary = "重新分析人物个性")
+    @PostMapping("/{personId}/reanalyze")
+    public ApiResponse<AnalysisResultVO> reanalyze(
+            @PathVariable String personId,
+            @RequestParam(required = false, defaultValue = "false") boolean useFallback) {
+        AnalysisResultVO vo = analysisService.analyze(personId, useFallback);
+        return ApiResponse.success("重新分析完成", vo);
+    }
 }
