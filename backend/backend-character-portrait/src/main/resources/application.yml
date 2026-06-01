@@ -1,0 +1,44 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: sca-backend
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# LLM配置（待部署环境明确后填充）
+llm:
+  provider: ollama
+  base-url:
+  model:
+  timeout: 60
+  max-retries: 3
+
+# 文件存储配置
+app:
+  file-storage:
+    base-dir: CharacterPortrait/data
+  cors:
+    # 允许的前端来源（逗号分隔），生产环境请修改为实际域名
+    allowed-origins: http://localhost:5173
+    # 是否允许携带Cookie
+    allow-credentials: true
+
+# SpringDoc OpenAPI 配置
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: alpha
+    tags-sorter: alpha
+  packages-to-scan: com.sca.portrait.controller
+
+# 日志配置
+logging:
+  level:
+    com.sca: DEBUG
+    org.springframework.web: INFO

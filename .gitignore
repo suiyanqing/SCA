@@ -1,0 +1,65 @@
+# ==================== IDE ====================
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/
+nbbuild/
+nbdist/
+
+# ==================== Maven ====================
+target/
+*.jar
+*.war
+*.ear
+
+# Maven wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# ==================== Node / Frontend ====================
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Package lock (optional - keep one)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==================== Data ====================
+# 运行时数据（开发环境可能产生）
+CharacterPortrait/data/
+!CharacterPortrait/data/.gitkeep
+**/CharacterPortrait/data/
+!**/CharacterPortrait/data/.gitkeep
+
+# ==================== Logs ====================
+logs/
+*.log
+
+# ==================== Environment ====================
+.env
+.env.local
+.env.*.local
+
+# ==================== Temp ====================
+*.tmp
+*.temp
+tmp/
+temp/
