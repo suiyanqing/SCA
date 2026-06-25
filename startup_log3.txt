@@ -56,3 +56,5 @@
 2026-06-01T14:01:44.577+08:00 DEBUG 38272 --- [sca-backend] [nio-8080-exec-6] c.s.p.service.impl.LlmServiceImpl        : LLM 可用性检查: urlConfigured=false, modelConfigured=false, available=false
 2026-06-01T14:01:44.577+08:00  INFO 38272 --- [sca-backend] [nio-8080-exec-6] c.s.p.service.impl.AnalysisServiceImpl   : 使用规则引擎进行个性分析（降级模式），personId=6713f2e3-4753-46eb-9b81-319bfc373d5f
 2026-06-01T14:01:44.589+08:00  INFO 38272 --- [sca-backend] [nio-8080-exec-6] c.s.p.repository.AnalysisRepository      : 分析结果已保存: id=e026b266-9a83-4dcc-bbec-712c86af09d1
+
+C:\Users\M00053587\Desktop\Desktop\SocialCommunicationAssessment\backend>
